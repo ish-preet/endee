@@ -1,0 +1,12 @@
+Retrieval-Augmented Generation (RAG) combines retrieval and generation.
+RAG is useful because the model can answer from trusted notes instead of guessing.
+Endee is a vector database for semantic search, RAG, and hybrid retrieval.
+Endee stores embeddings and returns the most similar notes for a query.
+Embeddings are numeric representations of meaning.
+Semantic search finds related ideas even when the exact words are different.
+In this project, each note is embedded and inserted into Endee before search.
+The backend retrieves the top matching Endee notes and uses them as the answer context.
+Java supports OOP concepts like inheritance, polymorphism, and encapsulation.
+Python is widely used in artificial intelligence and machine learning.
+Machine learning is a subset of artificial intelligence that allows systems to learn from data.
+Data science involves data analysis, visualization, and predictive modeling.
